@@ -14,7 +14,7 @@ run-%: build/%
 	DD_INFILE=./inputs/$*.txt ./build/$*
 
 test-%: build/%
-	DD_INFILE=./src/$*/test.input ./build/$*
+	DD_INFILE=./examples/$*.txt ./build/$*
 
 build:
 	mkdir -p build
