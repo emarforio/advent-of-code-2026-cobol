@@ -68,6 +68,7 @@
 
            CONTINUE.
 
+
        B-INIT SECTION.
            INITIALIZE WORKINGSTORAGE
                       TABLES
@@ -86,6 +87,7 @@
            END-EVALUATE
 
            CONTINUE.
+
 
        C-PROCESS SECTION.
 
@@ -163,18 +165,20 @@
           
            CONTINUE.
 
+
        XA-READ-INFILE SECTION.
 
            READ INFILE
              AT END
                SET WS-INFILE-EOF        TO TRUE
              NOT AT END
-               IF WS-FS-INFILE NOT = 00
+               IF WS-FS-INFILE NOT = C-FS-OK
                  DISPLAY 'Got status ' WS-FS-INFILE ' when reading file'
                  STOP RUN
            END-READ
 
            CONTINUE.
+
 
        Z-END SECTION.
 
