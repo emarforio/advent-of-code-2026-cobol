@@ -15,17 +15,19 @@ I use nix flakes to define the development environment so activate it with
 nix develop
 ```
 
-and then compile, test or run it with the make targets. The inputs for the
-puzzles go in the `inputs/` directory and should be named day01.txt etc.
+and then compile, test or run it with the make targets. If you don't have or
+use nix you can just install GnuCOBOL and make as you normally would, you got
+this! The inputs for the puzzles go in the `inputs/` directory and should be 
+named day01.txt etc.
 
 ```shell
-# Build a single day's source
+# Build a single day's source but don't run
 make build-day01
 
-# Run a day's solution against the example input
+# Run a day's solution against the example input (builds source if needed)
 make test-day01
 
-# Run a day's solution against the user specific input
+# Run a day's solution against the user specific input (builds source if needed)
 make run-day01
 ```
 
